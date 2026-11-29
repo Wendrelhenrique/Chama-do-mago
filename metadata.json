@@ -1,0 +1,6 @@
+{
+  "name": "Chama do Mago",
+  "description": "Jogo web estilo Flappy Bird onde um mago lança uma bola de fogo por obstáculos arcanos com pontuação máxima salva no navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

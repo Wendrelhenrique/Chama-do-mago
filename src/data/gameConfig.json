@@ -1,0 +1,127 @@
+{
+  "title": "Chama do Mago",
+  "storageKey": "chama_do_mago_save_v1",
+  "arena": {
+    "width": 960,
+    "height": 540,
+    "groundHeight": 46,
+    "fireballRadius": 15,
+    "fireballStartX": 230,
+    "fireballStartY": 245
+  },
+  "difficulties": {
+    "aprendiz": {
+      "id": "aprendiz",
+      "label": "Aprendiz",
+      "description": "Gravidade suave e vãos amplos que se fecham aos poucos conforme a pontuação sobe.",
+      "gravity": 1080,
+      "jumpVelocity": -385,
+      "scrollSpeed": 215,
+      "gapHeight": 168,
+      "minGapHeight": 124,
+      "maxScrollSpeed": 315,
+      "minSpawnDistance": 275,
+      "movingStartScore": 10,
+      "pillarWidth": 70,
+      "spawnDistance": 345
+    },
+    "mago": {
+      "id": "mago",
+      "label": "Mago",
+      "description": "Ritmo arcade com aceleração, vãos menores e pilares flutuantes em pontuações altas.",
+      "gravity": 1350,
+      "jumpVelocity": -430,
+      "scrollSpeed": 255,
+      "gapHeight": 148,
+      "minGapHeight": 110,
+      "maxScrollSpeed": 365,
+      "minSpawnDistance": 260,
+      "movingStartScore": 7,
+      "pillarWidth": 72,
+      "spawnDistance": 335
+    },
+    "arquimago": {
+      "id": "arquimago",
+      "label": "Arquimago",
+      "description": "Desafio intenso com escalada rápida de velocidade, gravidade e pilares móveis.",
+      "gravity": 1600,
+      "jumpVelocity": -472,
+      "scrollSpeed": 300,
+      "gapHeight": 132,
+      "minGapHeight": 100,
+      "maxScrollSpeed": 420,
+      "minSpawnDistance": 250,
+      "movingStartScore": 4,
+      "pillarWidth": 74,
+      "spawnDistance": 325
+    }
+  },
+  "medals": [
+    {
+      "id": "aprendiz_chama",
+      "minScore": 5,
+      "label": "Chama Nascente",
+      "tier": "Bronze",
+      "color": "#d97706"
+    },
+    {
+      "id": "centelha_prata",
+      "minScore": 15,
+      "label": "Centelha de Prata",
+      "tier": "Prata",
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "sol_dourado",
+      "minScore": 30,
+      "label": "Fúria Dourada",
+      "tier": "Ouro",
+      "color": "#facc15"
+    },
+    {
+      "id": "fenix_arcana",
+      "minScore": 50,
+      "label": "Fênix Arcana",
+      "tier": "Platina",
+      "color": "#38bdf8"
+    }
+  ],
+  "runeThemes": [
+    {
+      "minScore": 0,
+      "level": 1,
+      "name": "Runas de Obsidiana",
+      "stoneTop": "#1e293b",
+      "stoneBottom": "#0f172a",
+      "runeGlow": "#38bdf8",
+      "crystal": "#7dd3fc"
+    },
+    {
+      "minScore": 10,
+      "level": 2,
+      "name": "Runas de Esmeralda",
+      "stoneTop": "#1b2e2b",
+      "stoneBottom": "#0c1917",
+      "runeGlow": "#10b981",
+      "crystal": "#6ee7b7"
+    },
+    {
+      "minScore": 25,
+      "level": 3,
+      "name": "Runas de Brasa",
+      "stoneTop": "#2c1d24",
+      "stoneBottom": "#160d12",
+      "runeGlow": "#f59e0b",
+      "crystal": "#fde047"
+    },
+    {
+      "minScore": 45,
+      "level": 4,
+      "name": "Runas Carmesim",
+      "stoneTop": "#311821",
+      "stoneBottom": "#190a10",
+      "runeGlow": "#f43f5e",
+      "crystal": "#fda4af"
+    }
+  ]
+}
